@@ -1,0 +1,165 @@
+main > section > h1 {
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 60rem;
+    overflow: hidden;
+    gap: 0.5rem;
+}  
+
+.buscador {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid var(--border);
+}
+
+.filtros {
+    display: flex;
+    flex-direction: column;
+} 
+
+.filtro-grupo {
+    display: flex;
+    flex-wrap: wrap; /* Permite que los selects bajen a la siguiente línea si no caben */
+    gap: 1rem;
+    width: 100%;
+    background-color: transparent;
+    justify-content: space-between;
+}
+
+form > div > select {
+    flex: 1;
+    background-color: var(--primary);
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    padding: 0.5rem;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    border: 1px solid var(--border-color); /* Agrega un borde */
+    border-radius: 0.5rem; /* Bordes redondeados opcionales */
+    min-width: 180px; /* Ancho mínimo para que no se compriman demasiado */
+}
+
+form > div > select:hover {
+    border-color: var(--primary-hover);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Estilizar las opciones del dropdown */
+form > div > select option {
+  background-color: var(--primary-dark); /* o el color que prefieras */
+  color: var(--text-primary);
+  padding: 0.5rem;
+}
+
+/* Para el select cuando está abierto (algunos navegadores) */
+form > div > select:focus {
+  background: var(--primary-hover);
+}
+
+body {
+    gap: 0;
+}
+
+section article {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: transparent;
+    border: 2px solid var(--border);
+    padding: 1rem;
+    margin: 0;
+    border-radius: 0px;
+}
+
+section  article:nth-child(2) {
+    border-radius: 10px 10px 0px 0px;
+}
+
+section  article:nth-child(5) {
+    border-radius: 0px 0px 10px 10px;
+}
+
+section article h2, 
+section article h3 {
+    gap: 0;
+    padding: 0;
+    line-height: 0.7;
+}
+
+section article h3 {
+    color: var(--text-secondary);
+}
+
+section article p {
+    color : var(----text-muted);
+}
+
+section article a {
+    background-color: #09f;
+    width: 100px;
+    height: 35px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.rotulo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.encabezado {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+main > section:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+header {
+  border-bottom: 0;
+}
+
+footer {
+  border-top: 0;
+}
+
+.repaginacion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding:15px;
+}
+
+.repaginacion a {
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+}
+
+.repaginacion a:hover,
+.repaginacion a:focus {
+    background-color: var(--primary-light);
+}

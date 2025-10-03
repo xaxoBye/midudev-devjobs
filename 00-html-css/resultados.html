@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>DevJobs resultados</title>
+        <meta name="description" content="Resultado de la busqueda de las ofertas de trabajo" />
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="./styles.css" />
+        <link rel="stylesheet" href="./resultados.css" />
+    </head>
+
+    <body>
+        <header>
+            <h1>DevJobs</h1>
+            <nav>
+                <a href="./index.html">Inicio</a>
+                <a href="">Empleos</a>
+                <a href="">Empresas</a>
+                <a href="">Salarios</a>                
+            </nav>
+            <div class="btn-mnu-dcho">
+                <a href="">Subir CV</a>
+                <img class="avatarImg" src="./avatar.png" alt="Avatar perfil usuario" >
+            </div>
+        </header>
+        <main>
+            <section>
+                <h1>Encuentra tu próximo trabajo</h1>
+                <p>Explora miles de oportunidades en el sector tecnológico</p>
+                <aside class="filtros" role="search" aria-label="Filtros de tecnología">
+                    <form role="search">
+                        <div class="buscador">
+                            <svg  xmlns="http://www.w3.org/2000/svg"  
+                                    width="24"  
+                                    height="24"  
+                                    viewBox="0 0 24 24"  
+                                    fill="none"  
+                                    stroke="currentColor"  
+                                    stroke-width="1"  
+                                    stroke-linecap="round"  
+                                    stroke-linejoin="round"  
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-search">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                                <path d="M21 21l-6 -6" 
+                            />
+                            </svg>
+                            <input  type="text" placeholder="Buscar trabajos, empresas o habilidades"></input>
+                        </div>
+                        <div class="filtro-grupo">
+                            <select name="tecnologia">
+                                <option value="0">Tecnología</option>
+                                <option value="hardware">Hardware</option>
+                                <option value="software">Software</option>
+                                <option value="redes">Redes y telecomuniocaciones</option>
+                                <option value="bd">Base de datos</option>
+                                <option value="ciberseguridad">Ciberseguridad</option>
+                            </select> 
+                            <select name="Ubicación">
+                                <option value="0">Ubicación</option>
+                                <option value="bcn">Barcelona</option>
+                                <option value="prat">El Prat de Llobregat</option>
+                                <option value="hospitalet">Hospitalet de Llobregat</option>
+                                <option value="sc">Sant Cugat del Vallès</option>
+                                <option value="Badalona">Badalona</option>
+                            </select> 
+                            <select name="Tipo-contrato">
+                                <option value="0">Tipo contrato</option>
+                                <option value="horas">Por horas</option>
+                                <option value="obra">Por obra y servicio</option>
+                                <option value="indefinido">Indefinido</option>
+                                <option value="negro">Pago en negro 🙈</option>
+                            </select> 
+                            <select name="Nivel-experiencia">
+                                <option value="0">Nivel de experiencia</option>
+                                <option value="trainee">Trainee</option>
+                                <option value="junior">Junior</option>
+                                <option value="semi-senior">Semi-Senior</option>
+                                <option value="senior">Senior</option>
+                                <option value="lead">Lead</option>
+                                <option value="principal">Principal</option>
+                                <option value="architect">Architect</option>
+                                <option value="cto">CTO</option>
+                            </select>
+                        </div>
+                    </form>
+                </aside>
+            </section>
+            <section>
+                <header>
+                    <h1>Resultados de búsqueda</h1>
+                </header>
+                <article>
+                    <div class="rotulo">
+                        <span class="encabezado">
+                            <h2>Ingerniero de Software</h2>
+                            <h3><small>Tech Solutions Inc | Remoto</small></h3>
+                        </span>
+                        <a href="" class="aplicar">Aplicar</a>
+                    </div>
+                    <p>Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos de JavScript, React y Node.js. El candidato ideal debe ser capaz de trabajr en equipo y tner buenas habilidades de comunicación.</p>
+                </article>
+                <article>
+                    <div class="rotulo">
+                        <span class="encabezado">
+                            <h2>Analista de Datos</h2>
+                            <h3><small>Data Driven Co. | Ciudad de México</small></h3>
+                        </span>
+                        <a href="" class="aplicar">Aplicar</a>
+                    </div>
+                    <p>Estamos buscando un analista de datos con experiencia en el manejo de grandes conjuntos de datos y herramintas de visualización. Se requiere conocimiento de SQL, Python y R.</p>
+                </article>  
+                <article>
+                    <div class="rotulo">
+                        <span class="encabezado">
+                            <h2>Desarrollador de Aplicaciones Móviles</h2>
+                            <h3><small>Mobile Apps Ltd. | Guadalajara</small></h3>
+                        </span>
+                        <a href="" class="aplicar">Aplicar</a>
+                    </div>
+                    <p>Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimientos en Swift, Kotlin y el desarrollo de interfaces de usuario.</p>
+                </article>  
+                <article>
+                    <div class="rotulo">
+                        <span class="encabezado">
+                            <h2>Ingeniero de DevOps</h2>
+                            <h3><small>Cloud Services SA | Remoto</small></h3>
+                        </span>
+                        <a href="" class="aplicar">Aplicar</a>
+                    </div>
+                    <p>Estamos buscando un ingeniero de DevOps con experiencia en la gestión de infraestructuras en la nube, automatización de procesos y herramientas de integración continua. Se requiere conocimiento en AWS, Azure o GCP.</p>
+                </article>                  
+            </section>
+        </main>
+    </body>
+    <aside class="repaginacion">
+        <a ref=""><</a>
+        <a ref="">1</a>
+        <a ref="">2</a>
+        <a ref="">3</a>
+        <a ref="">4</a>
+        <a ref="">5</a>
+        <a ref="">></a>
+    </aside>
+    <footer>
+        <pre>
+            <style contenteditable
+                   style=" display: block" >
+
+            </style>
+        </pre>
+    </footer>
+</html>

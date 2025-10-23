@@ -1,0 +1,89 @@
+main {
+    width: 80%;
+    margin: auto;
+}
+ 
+main > section:first-of-type  {
+    margin-left: 1.5rem;
+}
+
+ul {
+    list-style:  none;
+    padding-left: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: left;
+    gap: 0.5rem;
+}
+
+li::before {
+  content: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%230287ca" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /><path d="M9 12l2 2l4 -4" /></svg>');
+  flex-shrink: 0;
+}
+
+header {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+.descripcion p,
+.descripcion h1 {
+    margin: 0;
+    padding: 0;
+}
+
+header.descripcion-cabecera {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+}
+
+.descripcion {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+.apply-now {
+
+    white-space: nowrap;
+}
+
+section article {
+    border: none;
+    margin-left: 0;
+    padding-left: 0;
+    margin-right: 0;
+    padding-right: 0;
+    width: 100%;
+}
+
+section article:last-of-type {
+    border-bottom: 2px solid var(--border);
+    border-radius: 0px;
+    margin-bottom: 25px;
+}
+
+
+
+footer {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+    width: 100%;
+    padding: 0;
+}
+
+.ancle-apply-job {
+    white-space: nowrap;
+    margin-bottom: 1rem;
+
+}
